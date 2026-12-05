@@ -1,7 +1,7 @@
-# CheatSheets
+
 *My rough notes*
 
-[Pages](https://dr-hakas3.github.io/CheatSheets/)
+[Pages](https://mr-0d3n.github.io/CheatSheets/)
 
 ---
 
