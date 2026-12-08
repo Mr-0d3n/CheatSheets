@@ -1,0 +1,20 @@
+User-agent: *
+Disallow: /
+
+# =========================
+# Mr-0d3n Knowledge Base
+# =========================
+#
+# Nothing interesting here.
+# Move along.
+#
+# flag{robots_are_always_watched}
+#
+# TODO:
+# - remove sensitive notes
+# - fix kerberos section
+# - stop leaking metadata
+#
+# "Security through obscurity is not security."
+#
+# =========================

@@ -1,0 +1,4 @@
+
+```zsh
+apt list --upgradable
+```
