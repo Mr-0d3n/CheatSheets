@@ -14,6 +14,7 @@ find /home/kevin /home/alice -name test -type f
 find ./ -type f -name '*.md' -print
 ```
 
+見つかったファイルを削除
 ```zsh
 find ./ -type f -name '*.md' -delete
 ```
