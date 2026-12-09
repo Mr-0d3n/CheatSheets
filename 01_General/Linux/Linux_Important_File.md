@@ -156,3 +156,7 @@ tags:
 /etc/yum.conf
 /usr/local/etc/php.ini
 ```
+
+```
+~/.local/share/Trash/files/
+```

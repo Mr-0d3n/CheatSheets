@@ -8,3 +8,7 @@ df -h
 ```bash
 du -sh /home
 ```
+
+```zsh
+sudo du -xhd1 / 2>/dev/null | sort -h
+```
