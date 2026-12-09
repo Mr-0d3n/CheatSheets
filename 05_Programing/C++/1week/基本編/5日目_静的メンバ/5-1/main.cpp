@@ -11,4 +11,12 @@ int main()
     CRat::showNum();
     r2 = new CRat();
     r3 = new CRat();
+    r2->squeak();
+    r3->squeak();
+    delete r1;
+    delete r2;
+    CRat::showNum();
+    delete r3;
+    CRat::showNum();
+    return 0;
 }

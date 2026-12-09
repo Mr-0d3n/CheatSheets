@@ -16,5 +16,6 @@ private:
     int m_id;
     //
     static int m_count;
-}
+};
+
 #endif // _RAT_H_
