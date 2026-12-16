@@ -1,8 +1,5 @@
 ---
-layout: default
 title: OSINT Methodology
-parent: OSINT
-grand_parent: Red Team
 nav_order: 1
 ---
 ## 1. 概要

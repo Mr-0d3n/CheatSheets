@@ -1,7 +1,5 @@
 ---
 title: DLL Hijacking -> BackupOperators
-parent: sinario
-grand_parent: WIn Privilege Escalation
 ---
 
 # walkthlough

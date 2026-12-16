@@ -1,9 +1,5 @@
 ---
-layout: default
 title: Domain Research
-parent: OSINT
-grand_parent: Red Team
-nav_order: 2
 ---
 ## 1. 概要
 

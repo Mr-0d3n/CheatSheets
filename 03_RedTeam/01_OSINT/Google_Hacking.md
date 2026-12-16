@@ -1,8 +1,5 @@
 ---
-layout: default
 title: Google Hacking
-parent: OSINT
-grand_parent: Red Team
 nav_order: 3
 ---
 ## 1. 概要

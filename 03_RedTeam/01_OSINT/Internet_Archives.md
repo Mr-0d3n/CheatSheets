@@ -1,9 +1,5 @@
 ---
-layout: default
 title: Internet Archives
-parent: OSINT
-grand_parent: Red Team
-nav_order: 4
 ---
 ## 1. 概要
 
