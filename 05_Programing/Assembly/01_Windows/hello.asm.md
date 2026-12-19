@@ -1,10 +1,11 @@
-以下は、Windows環境での「Hello, World!」プログラムをアセンブラで実装する例です。WindowsのAPIを使用してメッセージボックスを表示します。基本的に**Win32 API**を呼び出して「Hello, World!」を表示します。
+以下は、Windows環境での「Hello, World!」プログラムをアセンブラで実装する例です。WindowsのAPIを使用してメッセージボックスを表示します。
+基本的に**Win32 API**を呼び出して「Hello, World!」を表示します。
 
 ---
 
 # Hello, World! アセンブラプログラム (Windows)
 
-```assembly
+```asm
 section .data
     msg db 'Hello, World!', 0         ; 表示するメッセージ
     caption db 'Message', 0           ; メッセージボックスのタイトル
