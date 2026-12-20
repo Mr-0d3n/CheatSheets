@@ -36,4 +36,4 @@
    calling convention / 引数 / 戻り値
 9. **STEP 9：実践的な脆弱性解析**
 
-   Buffer Overflow / Format String / Pwn
+   `Buffer Overflow` / `Format String` / `Pwn`
