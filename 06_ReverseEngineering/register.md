@@ -16,6 +16,9 @@ nav_order: 1
 | `RDX` | 第3引数 |
 | `RCX` | 第4引数（Linux x64） / 第1引数（Windows x64） |
 | `RFLAGS` | 比較結果や条件分岐に使用するCPUフラグ |
+![[Pasted image 20261221110745.png]]
+
+![[Pasted image 20261221110805.png]]
 
 ---
 
