@@ -19,7 +19,9 @@ eax レジスタに入っている32ビット（4バイト）の値を、スタ�
 
 ---
 # MOVAPS
-movaps（Move Aligned Packed Single-Precision Floating-Point Values）は、x86/x86-64のSSE命令で、16バイト境界にアラインされた128ビット（単精度浮動小数点数 float 4つ分）のデータを転送する命令です。
+movaps（Move Aligned Packed Single-Precision Floating-Point Values）
+
+x86/x86-64のSSE命令で、16バイト境界にアラインされた128ビット（単精度浮動小数点数 float 4つ分）のデータを転送する命令です。
 
 ## 基本仕様
 • 対象: xmm レジスタ同士、または xmm レジスタとメモリ間の転送

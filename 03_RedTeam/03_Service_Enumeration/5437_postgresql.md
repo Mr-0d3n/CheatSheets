@@ -17,7 +17,7 @@ nav_order: 5437
 
 ## Service Info
 
-
+RDB
 
 ---
 ## Common security issues
@@ -32,6 +32,7 @@ https://github.com/netbiosX/Default-Credentials/blob/master/PostgreSQL-Default-P
 
 ## 1. Access
 
+## Command Line
 ```zsh
 psql -h 192.168.243.47 -p 5437 -U postgres
 ```
@@ -47,12 +48,26 @@ Type "help" for help.
 postgres=# 
 ```
 
+## URL
+```zsh
+
+```
 
 ---
 
 ## 2. Enumeration
 
 👉 Usually limited without credentials
+## Database List
+```zsh
+\l
+```
+
+## Tables List
+```zsh
+\dt
+```
+
 
 ---
 

