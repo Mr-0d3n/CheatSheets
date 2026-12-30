@@ -13,6 +13,7 @@ Windowsサービスは、サービス コントロール マネージャーに�
 
 ---
 # Usage 1
+
 Kali
 ```bash
 xfreerdp3 /u:"dave" /p:"lab" /v:192.168.236.220 /dynamic-resolution

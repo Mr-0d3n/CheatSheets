@@ -164,7 +164,6 @@ description: Temporary password = Winter2025!
 # NetExecでLDAP列挙
 
 接続確認：
-
 ```bash
 nxc ldap 10.10.10.10 \
 -u john \
@@ -172,7 +171,6 @@ nxc ldap 10.10.10.10 \
 ```
 
 ユーザー列挙：
-
 ```bash
 nxc ldap 10.10.10.10 \
 -u john \
@@ -181,7 +179,6 @@ nxc ldap 10.10.10.10 \
 ```
 
 グループ列挙：
-
 ```bash
 nxc ldap 10.10.10.10 \
 -u john \
@@ -190,7 +187,6 @@ nxc ldap 10.10.10.10 \
 ```
 
 コンピュータ列挙：
-
 ```bash
 nxc ldap 10.10.10.10 \
 -u john \
