@@ -1,8 +1,5 @@
 ---
 title: Port Scan
-parent: Recon
-grand_parent: Red Team
-nav_order: 2
 ---
 # Port Scan
 

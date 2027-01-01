@@ -6,7 +6,6 @@ nav_order: 6376
 ---
 # Redis
 
-
 ---
 
 ## Default Port
@@ -16,7 +15,6 @@ nav_order: 6376
 ---
 
 ## Service Info
-
 
 ---
 ## Common security issues

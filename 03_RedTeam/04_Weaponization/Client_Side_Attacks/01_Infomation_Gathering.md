@@ -1,7 +1,5 @@
 ---
-title: Infomation_Gathering
-parent: Weaponization
-grand_parent: Red Team
+title: Infomation Gathering
 ---
 
 # 情報収集

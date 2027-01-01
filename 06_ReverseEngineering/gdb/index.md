@@ -1,16 +1,8 @@
----
-title: gdb
-parent: Reverse Engineering
-has_children: true
-nav_order: 1
----
 
 # GDBの基本的なコマンド
 
-<details markdown="1">
-<summary>GDB起動</summary>
 
-### 起動
+## 起動
 
 ```bash
 gdb ./program
@@ -22,10 +14,7 @@ gdb ./program
 gdb -p PID
 ```
 
-</details>
-
-<details markdown="1">
-<summary>実行</summary>
+## 実行
 
 ### プログラム開始
 
@@ -45,10 +34,7 @@ run arg1 arg2
 run
 ```
 
-</details>
-
-<details markdown="1">
-<summary>ブレークポイント</summary>
+## ブレークポイント
 
 ### mainで停止
 
@@ -86,11 +72,7 @@ delete 1
 delete
 ```
 
-</details>
-
-<details markdown="1">
-<summary>ステップ実行</summary>
-
+### ステップ実行
 ### 関数内部に入る
 
 ```gdb
@@ -157,11 +139,7 @@ nexti
 ni
 ```
 
-</details>
-
-<details markdown="1">
-<summary>変数確認</summary>
-
+## 変数確認
 ### 変数表示
 
 ```gdb
@@ -185,12 +163,8 @@ p/x variable
 ```gdb
 p &variable
 ```
-
-</details>
-
-<details markdown="1">
-<summary>レジスタ確認</summary>
-
+---
+## レジスタ確認
 ### 全レジスタ表示
 
 ```gdb
@@ -215,11 +189,7 @@ p/x $rsp
 p/x $rax
 ```
 
-</details>
-
-<details markdown="1">
-<summary>メモリ確認</summary>
-
+## メモリ確認
 ### アドレス内容表示
 
 ```gdb
@@ -262,11 +232,8 @@ x/20i $rip
 x/64xb $rsp
 ```
 
-</details>
-
-<details markdown="1">
-<summary>スタック解析</summary>
-
+---
+## スタック解析
 ### コールスタック表示
 
 ```gdb
@@ -296,12 +263,8 @@ info locals
 ```gdb
 info args
 ```
-
-</details>
-
-<details markdown="1">
-<summary>アセンブリ解析</summary>
-
+---
+## アセンブリ解析
 ### 現在の関数を逆アセンブル
 
 ```gdb
@@ -331,12 +294,8 @@ info functions
 ```gdb
 x/10i $rip
 ```
-
-</details>
-
-<details markdown="1">
-<summary>値の変更（デバッグ・解析用）</summary>
-
+---
+## 値の変更
 ### 変数変更
 
 ```gdb
@@ -355,11 +314,7 @@ set $rax=0
 set *(int*)0x404000=1
 ```
 
-</details>
-
-<details markdown="1">
-<summary>TUIモード（画面分割）</summary>
-
+## TUIモード
 ### ソース表示
 
 ```gdb
@@ -390,10 +345,8 @@ layout regs
 Ctrl + X → A
 ```
 
-</details>
 
-<details markdown="1">
-<summary>CTF・リバースエンジニアリングでよく使う流れ</summary>
+## CTF・リバースエンジニアリングでよく使う流れ
 
 ```bash
 gdb ./chall
@@ -419,10 +372,7 @@ si
 bt
 ```
 
-</details>
-
-<details markdown="1">
-<summary>最重要コマンド（まず覚える）</summary>
+## 最重要コマンド（まず覚える）
 
 | コマンド | 用途 |
 |----------|------|
@@ -435,5 +385,3 @@ bt
 | `info registers` | レジスタ確認 |
 | `disassemble` | 逆アセンブル |
 | `bt` | コールスタック確認 |
-
-</details>

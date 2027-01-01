@@ -1,7 +1,5 @@
 ---
 title: Simple HTTP Server With Upload
-parent: Weaponization
-grand_parent: Red Team
 ---
 
 # SimpleHTTPServer

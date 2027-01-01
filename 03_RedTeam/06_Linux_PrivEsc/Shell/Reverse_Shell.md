@@ -1,7 +1,5 @@
 ---
 title: Reverse Shell
-parent: Initial Access
-grand_parent: Red Team
 ---
 
 ```sh

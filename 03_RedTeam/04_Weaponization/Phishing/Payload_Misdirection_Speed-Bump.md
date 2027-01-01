@@ -1,7 +1,5 @@
 ---
 title: Payload Misdirection Speed Bump
-parent: Weaponization
-grand_parent: Red Team
 ---
 
 # 受信メールフィルターの役割

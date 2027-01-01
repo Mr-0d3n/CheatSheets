@@ -1,7 +1,5 @@
 ---
 title: Windows Library FIle
-parent: Weaponization
-grand_parent: Red Team
 ---
 
 # WebDAV共有を設定
@@ -28,6 +26,7 @@ http://127.0.0.1
 - ライブラリの一般情報
 - ライブラリのプロパティ
 - ライブラリの場所
+
 ```bash
 <?xml version="1.0" encoding="UTF-8"?>
 <libraryDescription xmlns="http://schemas.microsoft.com/windows/2009/library">

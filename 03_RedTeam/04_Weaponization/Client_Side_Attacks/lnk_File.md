@@ -1,7 +1,5 @@
 ---
 title: lnk File
-parent: Weaponization
-grand_parent: Red Team
 ---
 
 # Repogitory
