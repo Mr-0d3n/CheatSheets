@@ -1,5 +1,5 @@
 ---
-title: 6376 Redis
+title: 6379 Redis
 parent: Services
 grand_parent: Red Team
 nav_order: 6376
